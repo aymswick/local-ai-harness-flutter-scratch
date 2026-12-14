@@ -1,0 +1,33 @@
+# Site
+title: "Personal IDE"
+description: >-
+  Vision, roadmap, and principles for a narrowly focused personal IDE for
+  Flutter/Dart development, with an LLM layer and enforced engineering
+  principles.
+url: "https://aymswick.github.io"
+baseurl: "/local-ai-harness-flutter-scratch"
+
+# Markdown processing
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  syntax_highlighter: rouge
+
+# Permalinks: clean, directory-style URLs (e.g. /vision/)
+permalink: pretty
+
+# Collections
+collections:
+  # No custom collections; docs are top-level pages.
+
+# Exclude these from the built site
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - node_modules/
+  - "*.log"
+  - README.md
+
+# No plugins required (GitHub Pages builds with its pinned github-pages gem)

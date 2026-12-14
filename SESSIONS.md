@@ -1,3 +1,10 @@
+---
+title: Sessions
+description: A log of working sessions on the Personal IDE.
+permalink: /sessions/
+layout: default
+---
+
 # Session Log
 
 ## Session 1 — 2026-12-13

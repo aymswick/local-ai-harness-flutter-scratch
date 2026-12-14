@@ -1,0 +1,19 @@
+{%- assign year = 'now' | date: '%Y' -%}
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-brand">
+      <span class="brand-prompt" aria-hidden="true">&#10095;</span>
+      {{ site.title | default: 'Personal IDE' }}
+    </p>
+    <p class="footer-note">
+      {%- if site.description -%}
+        {{ site.description }}
+      {%- else -%}
+        Vision, roadmap, and principles for a personal IDE.
+      {%- endif -%}
+    </p>
+    <p class="footer-meta">
+      &copy; {{ year }} Anthony Symkowick. Built with Jekyll; source on GitHub.
+    </p>
+  </div>
+</footer>

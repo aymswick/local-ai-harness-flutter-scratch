@@ -1,3 +1,10 @@
+---
+title: Changelog
+description: A running record of notable changes to the Personal IDE.
+permalink: /changelog/
+layout: default
+---
+
 # Changelog
 
 All notable changes to this project will be documented in this file.

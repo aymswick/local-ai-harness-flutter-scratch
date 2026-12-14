@@ -1,3 +1,10 @@
+---
+title: Vision
+description: Vision and architecture for the Personal IDE.
+permalink: /vision/
+layout: default
+---
+
 # Vision: Personal IDE for Flutter/Dart Development
 
 ## Core Goal

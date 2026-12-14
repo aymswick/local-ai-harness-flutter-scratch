@@ -1,0 +1,13 @@
+# Site navigation. Order here is the order rendered in the header.
+- title: Home
+  url: /
+- title: Vision
+  url: /vision/
+- title: Roadmap
+  url: /roadmap/
+- title: Principles
+  url: /principles/
+- title: Sessions
+  url: /sessions/
+- title: Changelog
+  url: /changelog/

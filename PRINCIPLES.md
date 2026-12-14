@@ -1,3 +1,10 @@
+---
+title: Principles
+description: The engineering principles the Personal IDE enforces.
+permalink: /principles/
+layout: default
+---
+
 # Principles
 
 **Status:** Draft — Phase 1 (meta-layer) artifact. See `ROADMAP.md` § Phase 1.

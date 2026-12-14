@@ -1,3 +1,10 @@
+---
+title: Roadmap
+description: The phases and milestones for the Personal IDE.
+permalink: /roadmap/
+layout: default
+---
+
 # Roadmap: Personal IDE for Flutter/Dart Development
 
 ## Guiding Principles
