@@ -1,11 +1,11 @@
 ---
 title: Roadmap
-description: The phases and milestones for the Personal IDE.
+description: The phases and milestones for metabuild.
 permalink: /roadmap/
 layout: default
 ---
 
-# Roadmap: Personal IDE for Flutter/Dart Development
+# Roadmap: metabuild — an ambient engineering toolchain for Flutter/Dart development
 
 ## Guiding Principles
 

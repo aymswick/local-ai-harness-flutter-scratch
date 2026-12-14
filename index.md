@@ -1,16 +1,16 @@
 ---
-title: "Personal IDE"
-description: "Vision, roadmap, and principles for a personal IDE for Flutter/Dart development."
+title: "metabuild"
+description: "Vision, roadmap, and principles for metabuild, an ambient engineering toolchain for Flutter/Dart development."
 permalink: /
 layout: default
 ---
 
 <section class="hero">
-  <h1 class="hero-title">Personal IDE</h1>
+  <h1 class="hero-title">metabuild</h1>
   <p class="hero-tagline">
-    Vision, roadmap, and principles for a narrowly focused IDE for
-    Flutter/Dart development &mdash; an LLM layer, enforced engineering
-    principles, and integration with community-standard tools.
+    Vision, roadmap, and principles for metabuild &mdash; an ambient
+    engineering toolchain for Flutter/Dart development: an LLM layer, enforced
+    engineering principles, and integration with community-standard tools.
   </p>
 </section>
 

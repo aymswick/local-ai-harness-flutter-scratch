@@ -1,6 +1,6 @@
 ---
 title: Sessions
-description: A log of working sessions on the Personal IDE.
+description: A log of working sessions on metabuild.
 permalink: /sessions/
 layout: default
 ---

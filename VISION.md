@@ -1,11 +1,11 @@
 ---
 title: Vision
-description: Vision and architecture for the Personal IDE.
+description: Vision and architecture for metabuild.
 permalink: /vision/
 layout: default
 ---
 
-# Vision: Personal IDE for Flutter/Dart Development
+# Vision: metabuild — an ambient engineering toolchain for Flutter/Dart development
 
 ## Core Goal
 Build a narrowly focused IDE for Anthony Symkowick to build Flutter/Dart apps, with an LLM layer, enforcement of personal engineering principles, and integration with community-standard tools.
@@ -93,7 +93,7 @@ Build a narrowly focused IDE for Anthony Symkowick to build Flutter/Dart apps, w
 3. **Poke Round** — does a Maestro run pass?
 
 ## Current State
-- Workspace: `/Users/aymswick/development/local-ai-harness-flutter-scratch`
+- Workspace: `/Users/aymswick/development/metabuild`
 - Existing bricks: `/Users/aymswick/development/tonys-prefabs` (app + feature bricks)
 - Local model server: oMLX at `http://127.0.0.1:8000/v1` (qwen4 + qwen3)
 - opencode v2.5.1 configured with oMLX provider

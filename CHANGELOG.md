@@ -1,6 +1,6 @@
 ---
 title: Changelog
-description: A running record of notable changes to the Personal IDE.
+description: A running record of notable changes to metabuild.
 permalink: /changelog/
 layout: default
 ---

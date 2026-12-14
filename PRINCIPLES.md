@@ -1,6 +1,6 @@
 ---
 title: Principles
-description: The engineering principles the Personal IDE enforces.
+description: The engineering principles metabuild enforces.
 permalink: /principles/
 layout: default
 ---

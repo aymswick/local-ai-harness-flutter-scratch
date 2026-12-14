@@ -1,9 +1,9 @@
 # Site
-title: "Personal IDE"
+title: "metabuild"
 description: >-
-  Vision, roadmap, and principles for a narrowly focused personal IDE for
-  Flutter/Dart development, with an LLM layer and enforced engineering
-  principles.
+  Vision, roadmap, and principles for metabuild, an ambient engineering
+  toolchain for Flutter/Dart development, with an LLM layer and enforced
+  engineering principles.
 url: "https://aymswick.github.io"
 baseurl: "/metabuild"
 
