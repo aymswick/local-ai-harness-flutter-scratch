@@ -1,11 +1,11 @@
 ---
-title: Inbox
+title: Backlog
 description: Ideas and notes captured outside the main thread.
-permalink: /inbox/
+permalink: /backlog/
 layout: default
 ---
 
-# Inbox
+# Backlog
 
 Ideas and notes captured outside the main thread. Triage later.
 

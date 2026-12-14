@@ -55,6 +55,6 @@ layout: default
 <p>
   See the <a href="{{ '/changelog/' | relative_url }}">changelog</a> for a
   running record of notable changes, and the
-  <a href="{{ '/inbox/' | relative_url }}">inbox</a> for ideas captured
+  <a href="{{ '/backlog/' | relative_url }}">backlog</a> for ideas captured
   outside the main thread.
 </p>
