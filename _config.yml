@@ -5,7 +5,7 @@ description: >-
   Flutter/Dart development, with an LLM layer and enforced engineering
   principles.
 url: "https://aymswick.github.io"
-baseurl: "/local-ai-harness-flutter-scratch"
+baseurl: "/metabuild"
 
 # Markdown processing
 markdown: kramdown
