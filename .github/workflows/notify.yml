@@ -1,0 +1,24 @@
+name: ntfy reminder
+
+# Daily "passion project" nudge, published via the ntfy.sh broker.
+# The topic is the credential and lives in the NTFY_TOPIC repo secret.
+
+on:
+  schedule:
+    # Daily at 02:37 UTC (~8:37 PM / 9:37 PM America/Chicago, DST-shifted).
+    - cron: "37 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  nudge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish nudge
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: ./tool/notify.sh
