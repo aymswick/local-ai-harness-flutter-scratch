@@ -1,7 +1,7 @@
 # Site
 title: "metabuild"
 description: >-
-  Vision, roadmap, and principles for metabuild, an ambient engineering
+  Vision, roadmap, and defaults for metabuild, an ambient engineering
   toolchain for Flutter/Dart development, with an LLM layer and enforced
   engineering principles.
 url: "https://aymswick.github.io"

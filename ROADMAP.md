@@ -239,3 +239,7 @@ Key constraint: Phases 0–3 are fully achievable with today's tooling and produ
 - IDE ↔ bricks relationship: does the IDE author bricks, or only consume them? (Phase 4)
 - jj vs git: which VCS does the IDE layer target first? (Phase 6)
 - Maintenance layer: embedded IDE layer vs. companion tool? (Phase 7)
+
+## Related documents
+- [Principles](/principles/) — the rules metabuild enforces
+- [Defaults](/defaults/) — the defaults ledger

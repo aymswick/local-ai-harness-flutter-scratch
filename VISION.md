@@ -92,3 +92,7 @@ metabuild tracks its own work habits and capacity. This is a live system, not a 
 - jj vs git: which VCS does the IDE layer target first?
 
 **Priority order, dependencies, and detailed layer descriptions: see `ROADMAP.md`.**
+
+## Related documents
+- [Principles](/principles/) — the rules metabuild enforces
+- [Defaults](/defaults/) — the defaults ledger

@@ -1,6 +1,6 @@
 ---
 title: "metabuild"
-description: "Vision, roadmap, and principles for metabuild, an ambient engineering toolchain for Flutter/Dart development."
+description: "Vision, roadmap, and defaults for metabuild, an ambient engineering toolchain for Flutter/Dart development."
 permalink: /
 layout: default
 ---
@@ -8,7 +8,7 @@ layout: default
 <section class="hero">
   <h1 class="hero-title">metabuild</h1>
   <p class="hero-tagline">
-    Vision, roadmap, and principles for metabuild &mdash; an ambient
+    Vision, roadmap, and defaults for metabuild &mdash; an ambient
     engineering toolchain for Flutter/Dart development: an LLM layer, enforced
     engineering principles, and integration with community-standard tools.
   </p>
@@ -39,14 +39,6 @@ layout: default
   <a class="stat" href="{{ '/roadmap/' | relative_url }}">
     <span class="stat-value">Roadmap</span>
     <span class="stat-label">The phases &amp; milestones</span>
-  </a>
-  <a class="stat" href="{{ '/principles/' | relative_url }}">
-    <span class="stat-value">Principles</span>
-    <span class="stat-label">The rules we enforce</span>
-  </a>
-  <a class="stat" href="{{ '/sessions/' | relative_url }}">
-    <span class="stat-value">Sessions</span>
-    <span class="stat-label">The work log</span>
   </a>
 </div>
 
