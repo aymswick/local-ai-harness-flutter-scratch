@@ -2,25 +2,24 @@
 #
 # notify.sh — publish the "passion project" nudge to an ntfy topic.
 #
-# The topic is the credential (ntfy.sh has no sign-up), so it is read from
-# the environment and never hardcoded: a repo secret in CI, an env var
-# locally.
+# The topic defaults to "metabuild" (the channel you're subscribed to on your
+# phone) but can be overridden with the NTFY_TOPIC env var.
 #
 # Delivery times are scheduled server-side via ntfy's At/Timezone headers, so
 # the nudges land at the same local clock times year-round, DST or not. The
 # times live here, in SCHEDULE — the single source of truth.
 #
 # Usage:
-#   NTFY_TOPIC=... tool/notify.sh
+#   tool/notify.sh                 # publishes to the "metabuild" topic
+#   NTFY_TOPIC=other tool/notify.sh
 
 set -euo pipefail
 
-: "${NTFY_TOPIC:?NTFY_TOPIC is not set — export it first (see tool/notify.sh)}"
-
 SERVER="${NTFY_SERVER:-https://ntfy.sh}"
 TIMEZONE="${NTFY_TIMEZONE:-America/Chicago}"
-TITLE="Your passion project is waiting"
-BODY="Your project isn't going anywhere — vision, roadmap, flow state, all still here. One tap and you're back in. No rush; it'll be here when you're ready."
+NTFY_TOPIC="${NTFY_TOPIC:-metabuild}"
+TITLE="metabuild is waiting"
+BODY="metabuild isn't going anywhere — vision, roadmap, flow state, all still here. One tap and you're back in. No rush; it'll be here when you're ready."
 URL="https://aymswick.github.io/metabuild/"
 
 # Local times at which the nudge should arrive, one per scheduled message.

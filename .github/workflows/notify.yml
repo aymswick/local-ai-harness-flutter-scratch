@@ -1,12 +1,14 @@
 name: ntfy reminder
 
-# Daily "passion project" nudge, published via the ntfy.sh broker.
-# The topic is the credential and lives in the NTFY_TOPIC repo secret.
+# Daily "passion project" nudge, published via the ntfy.sh broker to the
+# "metabuild" topic. Delivery times are scheduled by tool/notify.sh via
+# ntfy's At/Timezone headers, so they land on local clock time year-round.
 
 on:
   schedule:
-    # Daily at 02:37 UTC (~8:37 PM / 9:37 PM America/Chicago, DST-shifted).
-    - cron: "37 2 * * *"
+    # 12:00 UTC (~6 AM / 7 AM America/Chicago) — early enough that both
+    # delivery slots (11:00, 16:45) are still ahead later the same day.
+    - cron: "0 12 * * *"
   workflow_dispatch:
 
 permissions:
@@ -19,6 +21,4 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Publish nudge
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: ./tool/notify.sh
